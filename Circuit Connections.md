@@ -247,5 +247,6 @@ Overall Board:
 
 Regarding the MicroController
 - 17.78mm center to center of opposite rows on beetle
+
 Regarding the Display
 - 10.16mm center to center of opposite rows on display
