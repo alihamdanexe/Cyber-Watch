@@ -1,0 +1,22 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+Beetle RP2350 (DFR1188),Part,1,6.00,6.00,https://robotpishop.com/products/beetle-rp2350-mini-dual-core-development-board-arm-cortex-m33-risc-v,Robot Pi Shop,Grant,controller
+Beetle delivery from Robot pi shop,Shipping,1,6.00,6.00,,from Robot Pi shop,Grant,delivery
+74HC595,Part,1,0.50,0.50,https://ekt1.com/en/item/215779,Katranji,Grant,pin adder
+"3461AS 0.36"" 4-digit CC red",Part,1,1.00,1.00,https://ekt1.com/en/item/369330,Katranji,Grant,the display
+"LiPo 3.7 V 600 mAh, protected",Part,1,4.00,4.00,https://ekt1.com/en/item/249224,Katranji,Grant,the power source
+2N2222 TO-92,Part,5,0.15,0.75,https://ekt1.com/en/item/1247,Katranji,Grant,transistor
+R= 330R 1206,Part,8,0.10,0.80,https://ekt1.com/en/item/250007,katranji,Grant,resistor
+R= 1K1 1206,Part,5,0.10,0.50,https://ekt1.com/en/item/332036,Katranji,Grant,resistor
+R = 10k 1206 pulldown,Part,5,0.10,0.50,https://ekt1.com/en/item/221918,Katranji,Grant,resistor
+R = 100R 1206,Part,1,0.10,0.10,https://ekt1.com/en/item/221929,katranji,Grant,resistor
+100nFC 1206,Part,3,0.25,0.75,https://ekt1.com/en/item/221410,katranji,Grant,capacitor
+10uFC 1206,Part,2,0.25,0.50,https://ekt1.com/en/item/370737,Katrnji,Grant,capacitor
+Tactile switch 6x6x7 mm,Part,3,0.15,0.45,https://ekt1.com/en/item/5711,katranji,Grant,button
+switch,Part,1,0.30,0.30,https://ekt1.com/en/item/3869,katranji,Grant,swicth
+Buzzer 1.5V,Part,1,0.60,0.60,https://ekt1.com/en/item/216839,Katranji,Grant,buzzer
+1N5819,Part,1,0.30,0.30,https://ekt1.com/en/item/416993,Katranji,Grant,diode
+katranji TAX,Tax or fee,1,1.55,1.55,,katranji,Grant,TAX 11%
+Katranji Delivery,Shipping,1,3.00,3.00,,Katranji,Grant,delivery of components
+designed PCB,Part,5,1.00,5.00,https://www.pcbway.com/orderonline.aspx,PCB way,Grant,since the board is smaller than 100*100mm we are forced to a minimum order of 5pcs
+FedEx.ICP,Shipping,1,24.97,24.97,,FedEx.ICP,Grant,delivery fee from china to lebanon for PCBs
+Total,,,,57.57,,,,
